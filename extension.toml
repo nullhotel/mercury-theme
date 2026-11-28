@@ -1,0 +1,7 @@
+id = "mercury-theme"
+name = "Mercury Theme"
+description = "Mercury — a silver/gray theme ported from OpenCode, with dark and light variants"
+version = "0.1.0"
+schema_version = 1
+authors = ["nullhotel"]
+repository = "https://github.com/nullhotel/mercury-theme"
